@@ -51,7 +51,7 @@ function MainContent() {
           to collaborate with you to tackle your most complex challenges and
           drive your success.
         </p>
-        <Button buttonText="Learn More" />
+        <Button buttonText="Learn More" buttonStyle="learn-button" />
       </div>
     </main>
   );
