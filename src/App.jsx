@@ -104,8 +104,8 @@ function Footer() {
   );
 }
 
-function Button() {
-  return <button className="add-to-cart-button">Add to Cart</button>;
+function Button({ buttonText }) {
+  return <button className="add-to-cart-button">{buttonText}</button>;
 }
 
 function App() {
