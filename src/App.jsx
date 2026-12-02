@@ -51,7 +51,7 @@ function MainContent() {
           to collaborate with you to tackle your most complex challenges and
           drive your success.
         </p>
-        <Button buttonText="Learn More"/>
+        <Button buttonText="Learn More" />
       </div>
     </main>
   );
@@ -70,7 +70,7 @@ function ProductSection() {
             />
             <h3>Premium Bluetooth Headphones</h3>
             <p className="product-price">2,400 Baht</p>
-            <Button buttonText="Add to Cart"/>
+            <Button buttonText="Add to Cart" />
           </div>
           <div className="product-card">
             <img
@@ -79,7 +79,7 @@ function ProductSection() {
             />
             <h3>Classic Leather Watch</h3>
             <p className="product-price">4,000 Baht</p>
-            <Button buttonText="Add to Cart"/>
+            <Button buttonText="Add to Cart" />
           </div>
           <div className="product-card">
             <img
@@ -88,7 +88,7 @@ function ProductSection() {
             />
             <h3>Organic Green Tea</h3>
             <p className="product-price">79.99 Baht</p>
-            <Button buttonText="Add to Cart"/>
+            <Button buttonText="Add to Cart" />
           </div>
         </div>
       </div>
@@ -104,8 +104,8 @@ function Footer() {
   );
 }
 
-function Button({ buttonText }) {
-  return <button className="add-to-cart-button">{buttonText}</button>;
+function Button({ buttonText, buttonStyle }) {
+  return <button className={buttonStyle}>{buttonText}</button>;
 }
 
 function App() {
